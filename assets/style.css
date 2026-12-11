@@ -131,7 +131,7 @@ main > section { margin-bottom: 56px; }
 }
 
 :root { --m365: #c43e1c; --ok: #107c10; }
-.sec-lead { color: var(--muted); margin: -8px 0 22px; max-width: 760px; }
+.sec-lead { color: var(--muted); margin: -8px 0 22px; }
 
 /* MCT */
 .mct { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px; }
